@@ -30,7 +30,7 @@ Purge Uninstaller removes an app completely on Windows and Mac. It removes the a
 
 ## Free and Pro
 
-| | Free | Pro, $29 once |
+| | Free | Pro, $19 once |
 |---|---|---|
 | Uninstall | Unlimited | Unlimited |
 | Leftover cleans and right-click changes | 5 a month | Unlimited |
